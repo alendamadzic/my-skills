@@ -16,6 +16,12 @@ Or run directly from GitHub (no clone needed):
 bash <(curl -s https://raw.githubusercontent.com/alendamadzic/my-skills/main/install-skills.sh)
 ```
 
+To update skills you've already installed to their latest versions:
+
+```bash
+bash install-skills.sh --update
+```
+
 ### Skills installed
 
 | Skill | Description |
